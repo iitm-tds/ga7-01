@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report - Interactive Presentation</title>
+  <meta name="description" content="RevealJS Quarterly Earnings Presentation">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/theme/black.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/plugin/highlight/monokai.css">
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+    <!-- Title Slide -->
+    <section>
+      <h2>Quarterly Earnings Report</h2>
+      <p><strong>Technical Consultant:</strong> Manu C</p>
+      <p>Email: <a href="mailto:22f3001085@ds.study.iitm.ac.in">22f3001085@ds.study.iitm.ac.in</a></p>
+      <aside class="notes">
+        Introduce yourself and set the stage for the presentation.
+      </aside>
+    </section>
+
+    <!-- Markdown Slide -->
+    <section data-markdown>
+      <textarea data-template>
+### Key Takeaways
+
+- **Revenue Growth:** Up by 15% QoQ
+- **Cost Optimization:** Achieved 8% reduction in operating expenses
+- **Customer Base:** 20% increase in active customers
+
+*Next: Animated earnings breakdown...*
+      </textarea>
+      <aside class="notes">
+        Briefly highlight the most important outcomes for the quarter.
+      </aside>
+    </section>
+
+    <!-- Animated Fragments Slide -->
+    <section>
+      <h3>Earnings Breakdown</h3>
+      <ul>
+        <li class="fragment">Revenue: <strong>$45M</strong></li>
+        <li class="fragment">Net Profit: <strong>$9M</strong></li>
+        <li class="fragment">EBITDA Margin: <strong>18%</strong></li>
+      </ul>
+      <aside class="notes">
+        Discuss each line item as it appears. Use this slide to keep the focus on one metric at a time.
+      </aside>
+    </section>
+
+    <!-- Code and Highlighting -->
+    <section>
+      <h3>Data Extraction Pipeline</h3>
+      <pre><code class="python">
+import pandas as pd
+
+def calculate_earnings(data):
+    revenue = data['revenue'].sum()
+    expenses = data['expenses'].sum()
+    profit = revenue - expenses
+    return profit
+      </code></pre>
+      <aside class="notes">
+        This Python snippet illustrates our ETL process for quarterly data automation.
+      </aside>
+    </section>
+
+    <!-- Math Equations with KaTeX/LaTeX -->
+    <section>
+      <h3>Key Financial Formula</h3>
+      <p>
+        \( \text{Net Profit Margin} = \frac{\text{Net Profit}}{\text{Revenue}} \times 100\% \)
+      </p>
+      <aside class="notes">
+        Use this equation to explain how profitability is calculated.
+      </aside>
+    </section>
+
+    <!-- Closing Slide -->
+    <section>
+      <h2>Thank you!</h2>
+      <p>Questions? Contact: 22f3001085@ds.study.iitm.ac.in</p>
+    </section>
+
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/markdown/markdown.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/highlight/highlight.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/math/math.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealMath.KaTeX ],
+    slideNumber: true
+  });
+</script>
+</body>
+</html>
